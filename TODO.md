@@ -1,2 +1,2 @@
-1. Implement shops
-2. Implement breweries
+1. Implement shops, see [shop.json](https://github.com/HopEdia/Designs/blob/master/api/types/shop.json)
+2. Implement breweries, see [brewery.json](https://github.com/HopEdia/Designs/blob/master/api/types/brewery.json)
